@@ -6,7 +6,7 @@ import pandas as pd
 import streamlit as st
 
 
-# ---------- ALGORITMA ----------
+#ALGORITMA
 def merge(kiri, kanan, kunci):
     """Gabungkan dua list yang sudah urut (dipakai kedua versi)."""
     hasil = []
@@ -60,7 +60,7 @@ def ukur(fungsi, data, kunci, ulang=5):
     return statistics.median(waktu)
 
 
-# ---------- DATA ----------
+#DATA
 def data_contoh(n):
     return [{"title": f"Produk contoh {i}", "price": round(random.uniform(1, 500), 2),
              "stars": round(random.uniform(1, 5), 1), "reviews": random.randint(0, 5000)}
@@ -75,7 +75,7 @@ def baca_csv(file):
     return df.sample(min(len(df), 100_000), random_state=1).to_dict("records")
 
 
-# ---------- TAMPILAN ----------
+#TAMPILAN
 st.title("Merge Sort Produk E-Commerce: Iteratif vs Rekursif")
 
 file = st.file_uploader("Upload CSV Amazon Products (kosongkan untuk data contoh acak)", type="csv")
